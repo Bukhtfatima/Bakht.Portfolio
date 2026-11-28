@@ -1,0 +1,16 @@
+{
+  "name": "bakht-fatima-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static portfolio site, no framework.",
+  "scripts": {
+    "build:css": "csso css/style.css --output css/style.min.css",
+    "build:js": "terser js/hero.js js/main.js --compress --mangle --output js/main.min.js",
+    "build": "npm run build:css && npm run build:js",
+    "start": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "csso-cli": "^4.0.2",
+    "terser": "^5.31.0"
+  }
+}
